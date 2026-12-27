@@ -1,27 +1,20 @@
-High School Student · Competitive Programmer · C++
+markdown
+### High School Student · Competitive Programmer · C++
 
-About
+High school student writing C++ and solving algorithmic problems. Mostly focused on competitive programming and how low-level systems run fast.
 
-High school student interested in algorithms, systems programming, and the engineering behind high-performance software.
+---
 
-Currently spending most of my time on competitive programming and getting better at C++.
+#### Currently
+* **CP:** Codeforces · Project Euler · INOI
+* **Tech:** Modern C++, Algorithms & Data Structures
 
-Current Focus
-Competitive Programming
-Algorithms & Data Structures
-Modern C++
-Codeforces
-Project Euler
-INOI
-Interests
-Low-latency systems & performance engineering
-Quantitative development
-High-Frequency Trading (HFT)
-Crypto market making
-Game development
-Cybersecurity
-Long-term Direction
+#### Interests
+* Low-latency systems & performance
+* Quant dev, HFT & crypto market making
+* Game dev & cybersecurity
 
-Exploring the intersection of systems programming, performance engineering, and financial markets.
+---
 
-Less talk, more problem solving.
+`Less talk, more problem solving.`
+Use code with caution.
