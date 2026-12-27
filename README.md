@@ -1,9 +1,6 @@
-<div align="center">
-  <img src="capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:d97706,100:0d1117&height=110&section=header&text=muffin-257&fontSize=36&fontColor=ffffff&fontAlignY=40" width="100%" />
-  <img src="(https://demolab.com)" alt="Typing SVG" />
-</div>
-
-<br>
+<p align="center">
+  <img src="https://vercel.app" width="100%" />
+</p>
 
 ```text
 \$ whoami
@@ -11,28 +8,46 @@ high school student // writing C++ and solving algorithmic problems.
 mostly focused on competitive programming and how low-level systems run fast.
 ```
 
-### `01` // Currently
-* **Competitive Programming:** [Codeforces (`leonnn_`)](https://codeforces.com_) · [Project Euler (`leonnn_`)](https://projecteuler.net_) · **INOI**
-* **Core:** Modern C++ (C++20/23) · Algorithms & Data Structures · Linux
+---
 
-### `02` // Interests
+### `01` // Stack & Platforms
+<p align="left">
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <a href="https://codeforces.com_">
+    <img src="https://shields.io" />
+  </a>
+  <a href="https://projecteuler.net">
+    <img src="https://shields.io" />
+  </a>
+</p>
 
-| Systems & Markets | Security & Dev |
+---
+
+### `02` // Currently Grinding
+* **Competitive Programming:** Codeforces (`leonnn_`) · Project Euler (`leonnn_`) · **INOI**
+* **Core:** Modern C++ (C++20/23), Algorithms & Data Structures
+
+### `03` // Interests
+
+| Systems & Markets | Dev & Security |
 | :--- | :--- |
-| Low-latency systems & performance | Game development |
+| Low-latency systems & performance | Game development (Unreal Engine) |
 | Quant dev & High-Frequency Trading (HFT) | Cybersecurity |
 | Crypto market making | |
 
 ---
 
-<div align="center">
-  <img src="codeforces-readme-stats.vercel.app/api/card?username=leonnn_&theme=gruvbox" height="175" />
+<p align="center">
+  <img src="https://vercel.app" height="175" />
   <br><br>
-  <img src="github-readme-activity-graph.vercel.app/graph?username=muffin-257&bg_color=0d1117&color=d97706&line=d97706&point=ffffff&area=true&hide_border=true" width="95%" />
+  <img src="https://vercel.app" width="95%" />
   <br><br>
-  <img src="https://tenor.com" width="110" />
-</div>
+  <img src="https://tenor.com" width="80" alt="walking cat" />
+</p>
 
-<div align="right">
+<p align="right">
   <code>Less talk, more problem solving.</code>
-</div>
+</p>
