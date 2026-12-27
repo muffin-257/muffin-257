@@ -1,5 +1,3 @@
-Vedant
-
 High School Student · Competitive Programmer · C++
 
 About
