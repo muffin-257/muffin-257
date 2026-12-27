@@ -17,4 +17,3 @@ High school student writing C++ and solving algorithmic problems. Mostly focused
 ---
 
 `Less talk, more problem solving.`
-Use code with caution.
