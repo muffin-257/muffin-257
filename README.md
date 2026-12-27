@@ -1,5 +1,5 @@
 <div align="center">
-  <!-- Amber Wave Header matching your PFP -->
+  <!-- Amber Wave Header -->
   <img src="https://vercel.app" width="100%" />
 
   <!-- Live Typing Animation -->
@@ -15,7 +15,7 @@ mostly focused on competitive programming and how low-level systems run fast.
 ```
 
 ### `01` // Currently
-* **Competitive Programming:** [Codeforces (`leonnn_`)](https://codeforces.com_) · [Project Euler (`leonnn_`)](https://projecteuler.net) · **INOI**
+* **Competitive Programming:** [Codeforces (`leonnn_`)](https://codeforces.com_) · [Project Euler (`leonnn_`)](https://projecteuler.net_) · **INOI**
 * **Core:** Modern C++ (C++20/23) · Algorithms & Data Structures · Linux
 
 ### `02` // Interests
@@ -40,7 +40,7 @@ mostly focused on competitive programming and how low-level systems run fast.
   <br><br>
 
   <!-- Roaming Pixel Cat -->
-  <img src="https://tenor.com" width="120" />
+  <img src="https://tenor.com" width="110" />
 </div>
 
 <div align="right">
