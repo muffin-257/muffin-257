@@ -1,9 +1,6 @@
 <div align="center">
-  <!-- Amber Wave Header -->
-  <img src="https://vercel.app" width="100%" />
-
-  <!-- Live Typing Animation -->
-  <img src="https://demolab.com" alt="Typing SVG" />
+  <img src="capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:d97706,100:0d1117&height=110&section=header&text=muffin-257&fontSize=36&fontColor=ffffff&fontAlignY=40" width="100%" />
+  <img src="(https://demolab.com)" alt="Typing SVG" />
 </div>
 
 <br>
@@ -29,17 +26,10 @@ mostly focused on competitive programming and how low-level systems run fast.
 ---
 
 <div align="center">
-  <!-- Live Codeforces Rating Card -->
-  <img src="https://vercel.app" height="175" />
-  
+  <img src="codeforces-readme-stats.vercel.app/api/card?username=leonnn_&theme=gruvbox" height="175" />
   <br><br>
-
-  <!-- Live GitHub Activity Graph -->
-  <img src="https://vercel.app" width="95%" />
-
+  <img src="github-readme-activity-graph.vercel.app/graph?username=muffin-257&bg_color=0d1117&color=d97706&line=d97706&point=ffffff&area=true&hide_border=true" width="95%" />
   <br><br>
-
-  <!-- Roaming Pixel Cat -->
   <img src="https://tenor.com" width="110" />
 </div>
 
